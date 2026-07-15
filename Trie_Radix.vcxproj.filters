@@ -24,6 +24,9 @@
     <ClInclude Include="radix.h">
       <Filter>Исходные файлы</Filter>
     </ClInclude>
+    <ClInclude Include="benchmark.h">
+      <Filter>Исходные файлы</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="utils.c">
@@ -36,6 +39,9 @@
       <Filter>Исходные файлы</Filter>
     </ClCompile>
     <ClCompile Include="main.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="benchmark.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>

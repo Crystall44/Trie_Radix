@@ -5,6 +5,7 @@
 #include <locale.h>
 #include <time.h>
 #include "trie.h"
+#include "benchmark.h"
 #include "radix.h"
 #include "utils.h"
 
@@ -773,6 +774,8 @@ int main(void) {
     else {
         printf("\nЕсть проваленные тесты!\n");
     }
+
+    run_benchmark();
 
     return (failed == 0) ? 0 : 1;
 }

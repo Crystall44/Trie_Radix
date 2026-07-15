@@ -19,11 +19,13 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="benchmark.h" />
     <ClInclude Include="radix.h" />
     <ClInclude Include="trie.h" />
     <ClInclude Include="utils.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="benchmark.c" />
     <ClCompile Include="main.c" />
     <ClCompile Include="radix.c" />
     <ClCompile Include="trie.c" />
